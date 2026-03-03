@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Russel Socias Portfolio</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for social icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+
+    <!-- Navbar -->
+    <nav>
+        <div class="nav-left">
+            <img src="russel.jpg" alt="Russel Socias" class="profile-pic">
+            <h1>Russell Dave Socias</h1>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="mode-toggle">Toggle Mode</button>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <h2>Welcome to My Portfolio</h2>
+        <div class="hero-text">
+            <p>Hi everyone! Magandang araw, maayong adlaw, and good day! You’re welcome to explore my works and projects below. I have also provided a self-description just to know me hehe, and if you’re interested, you can reach me through the contact section.</p>
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>I’m Russell Dave Socias, a CS student from NEMSU Lianga Campus. I’m 20 years old, a dancer, choreographer, and an artist. I love artistic expression to share emotions, opinions, and love. I’m also a leader, public speaker, and academic achiever. Currently, I’m Head of Marketing and Research at AbTech Works.</p>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <h2>My Projects</h2>
+        <div class="project-list">
+
+            <!-- Embedded Project -->
+            <div class="project" data-type="image" data-src="embedded.jpg" data-desc="This final project, called the 4WD Robot, was assigned to our group last semester. We assembled and programmed the robot, then presented it to our instructor and debugged together.">
+                <img src="embedded.jpg" alt="Embedded Project">
+                <p>Embedded</p>
+            </div>
+
+            <!-- Understanding the Self -->
+            <div class="project" data-type="image" data-src="enderstanding.jpg" data-desc="This scrapbook was our final project for the Understanding the Self course. It represents who we are as individuals, every page features a different representation of ourselves.">
+                <img src="enderstanding.jpg" alt="Understanding the Self">
+                <p>Understanding the Self</p>
+            </div>
+
+            <!-- Discrete Structure 2 -->
+            <div class="project" data-type="multiple" data-src='["ds1.png","ds2.png","ds3.png"]' data-desc="This project was given during our midterm for Discrete Structure 2. It was assigned individually, helping improve our research and analysis skills by focusing on cryptography.">
+                <img src="ds1.png" alt="Discrete Structure 2">
+                <p>Discrete Structure 2</p>
+            </div>
+
+            <!-- Video Project -->
+            <div class="project" data-type="video" data-src="entrepvid.mp4" data-desc="This video pitch was our final requirement for the Entrepreneurial Mind course. We created a prototype for it.">
+                <img src="em1.png" alt="Video Pitch">
+                <p>Video Pitch</p>
+            </div>
+
+            <!-- Entrepreneurial Logo -->
+            <div class="project" data-type="image" data-src="entrep.jpg" data-desc="This logo represents our pitch called FindMe, a midterm requirement for the Entrepreneurial Mind course. We presented it to the Computer Science department staff and underwent a questioning session about our concept.">
+                <img src="entrep.jpg" alt="Entrepreneurial Logo">
+                <p>Entrepreneurial Logo</p>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <p>If you want to get in touch, you can reach me at <a href="russelldavesocias3@gmail.com">russelldavesocias3@gmail.com
+</a></p>
+
+        <!-- Social Links -->
+        <div class="social-links">
+            <a href="https://facebook.com/Russell Socias Mantilla" target="_blank">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://instagram.com/russsellscs" target="_blank">
+                <i class="fab fa-instagram"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Project Modal -->
+    <div id="project-modal" class="modal">
+        <span class="close">&times;</span>
+        <div class="modal-content">
+            <div id="modal-media"></div>
+            <p id="modal-desc"></p>
+        </div>
+    </div>
+
+  
+    <div id="zoom-overlay" class="zoom-overlay">
+        <img src="" alt="Zoomed Image">
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
